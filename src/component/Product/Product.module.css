@@ -1,0 +1,53 @@
+.product {
+  padding: 0;
+}
+
+.title {
+  font-size: 18px;
+
+}
+
+.category {
+  color: rgba(0, 0, 0, 0.5);
+
+  font-size: 15px;
+}
+
+.price {
+  color: red;
+  font-size: 18px;
+  font-weight: bold;
+
+}
+
+img {
+  width: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.price::before {
+  content: '￥';
+  font-size: 15px;
+}
+
+.mid {
+  width: 210px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.stock {
+
+  color: green;
+
+}
+
+.outof {
+  color: red;
+}
+
+.foot {
+  display: flex;
+  justify-content: space-between;
+}

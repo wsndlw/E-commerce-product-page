@@ -1,0 +1,24 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.container {
+  display: flex;
+  overflow-x: auto;
+  gap: 16px;
+  scroll-behavior: smooth;
+  padding-bottom: 8px;
+}
+
+.item {
+  min-width: 240px;
+  max-width: 240px;
+  flex: 0 0 auto;
+}
+
+.skeletonItem {
+  min-width: 200px;
+  flex: 0 0 auto;
+}
